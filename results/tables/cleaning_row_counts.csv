@@ -1,0 +1,4 @@
+stage,rows
+raw,100000
+after exact duplicate removal,100000
+eligible for EDA,99996

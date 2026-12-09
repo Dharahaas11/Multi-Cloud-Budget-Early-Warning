@@ -1,0 +1,65 @@
+field,check,count
+AvailabilityZone,missing,89370
+BilledCost,missing,0
+BillingAccountId,missing,0
+BillingAccountName,missing,685
+BillingCurrency,missing,4
+BillingPeriodEnd,missing,0
+BillingPeriodStart,missing,0
+ChargeCategory,missing,0
+ChargeClass,missing,100000
+ChargeDescription,missing,1
+ChargeFrequency,missing,2
+ChargePeriodEnd,missing,0
+ChargePeriodStart,missing,0
+CommitmentDiscountCategory,missing,99757
+CommitmentDiscountId,missing,99757
+CommitmentDiscountName,missing,99985
+CommitmentDiscountStatus,missing,99757
+CommitmentDiscountType,missing,99757
+ConsumedQuantity,missing,291
+ConsumedUnit,missing,291
+ContractedCost,missing,683
+ContractedUnitPrice,missing,689
+EffectiveCost,missing,0
+InvoiceIssuerName,missing,2
+ListCost,missing,6
+ListUnitPrice,missing,108
+PricingCategory,missing,683
+PricingQuantity,missing,6
+PricingUnit,missing,6
+ProviderName,missing,0
+PublisherName,missing,12
+RegionId,missing,689
+RegionName,missing,400
+ResourceId,missing,8455
+ResourceName,missing,95036
+ResourceType,missing,79858
+ServiceCategory,missing,27
+Id,missing,0
+ServiceName,missing,0
+SkuId,missing,7
+SkuPriceId,missing,971
+SubAccountId,missing,1
+SubAccountName,missing,2
+Tags,missing,31342
+all columns,exact duplicate rows,0
+ChargePeriodStart,nonmissing unparseable dates,0
+ChargePeriodEnd,nonmissing unparseable dates,0
+BillingPeriodStart,nonmissing unparseable dates,0
+BillingPeriodEnd,nonmissing unparseable dates,0
+BilledCost,nonmissing nonnumeric values,0
+BilledCost,infinite values,0
+BilledCost,negative values retained,1925
+EffectiveCost,nonmissing nonnumeric values,0
+EffectiveCost,infinite values,0
+EffectiveCost,negative values retained,1614
+ContractedCost,nonmissing nonnumeric values,0
+ContractedCost,infinite values,0
+ContractedCost,negative values retained,1596
+ListCost,nonmissing nonnumeric values,0
+ListCost,infinite values,0
+ListCost,negative values retained,1789
+ChargePeriod,end not after start,0
+BillingPeriod,end not after start,0
+ChargePeriod,outside stated billing interval,37

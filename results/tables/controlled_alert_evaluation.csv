@@ -1,0 +1,4 @@
+provider,currency,month,scenario,data_origin,cost_basis,evaluation_day,days_in_month,available_days,missing_days,missing_dates,first_7_days_cost,first_10_days_cost,monthly_budget,projected_monthly_cost,projected_overrun_pct,decision,reason,expected_decision,functional_test_pass
+AWS,USD,2026-11,Budget overrun,CONTROLLED,SYNTHETIC_TEST_COST,10,30,10,0,,210,360,990.00,1080,9.0909,ALERT,PROJECTED_BUDGET_EXCEEDED,ALERT,True
+AWS,USD,2026-11,Within budget,CONTROLLED,SYNTHETIC_TEST_COST,10,30,10,0,,210,300,990.00,900,-9.0909,NO_ALERT,WITHIN_PROJECTED_BUDGET,NO_ALERT,True
+AWS,USD,2026-11,Exact budget boundary,CONTROLLED,SYNTHETIC_TEST_COST,10,30,10,0,,210,330,990.00,990,0.0000,NO_ALERT,WITHIN_PROJECTED_BUDGET,NO_ALERT,True
