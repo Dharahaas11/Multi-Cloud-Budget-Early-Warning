@@ -1,0 +1,32 @@
+{
+  "eTag": null,
+  "id": "subscriptions/c3fe2458-5fe3-4cd1-b4af-2ead0e70b004/providers/Microsoft.CostManagement/query/e9217611-5d2e-474a-b9b3-721162dbc6b3",
+  "location": null,
+  "name": "e9217611-5d2e-474a-b9b3-721162dbc6b3",
+  "properties": {
+    "columns": [
+      {
+        "name": "PreTaxCost",
+        "type": "Number"
+      },
+      {
+        "name": "UsageDate",
+        "type": "Number"
+      },
+      {
+        "name": "Currency",
+        "type": "String"
+      }
+    ],
+    "nextLink": null,
+    "rows": [
+      [
+        0.0011808365,
+        20261117,
+        "INR"
+      ]
+    ]
+  },
+  "sku": null,
+  "type": "Microsoft.CostManagement/query"
+}
