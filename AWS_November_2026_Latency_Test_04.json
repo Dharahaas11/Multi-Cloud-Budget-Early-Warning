@@ -1,0 +1,480 @@
+{
+  "timestamp": "2026-12-07T19:08:20.330318+00:00",
+  "data_source": "AWS_COST_EXPLORER",
+  "provider": "AWS",
+  "metric": "UnblendedCost",
+  "currency": "USD",
+  "start_date": "2026-11-01",
+  "end_date_exclusive": "2026-12-01",
+  "status": "OK",
+  "expected_days": 30,
+  "days_returned": 30,
+  "usable_days": 30,
+  "missing_dates": [],
+  "empty_dates": [],
+  "date_coverage_pct": 100,
+  "nonzero_usage_days": 15,
+  "nonzero_days": 0,
+  "total_usage_cost_usd": 4.5553575593,
+  "total_credit_usd": -4.55535756,
+  "total_tax_usd": 0,
+  "total_other_cost_usd": 0,
+  "total_net_cost_usd": -7e-10,
+  "total_cost_usd": -7e-10,
+  "data_status": "NONZERO_USAGE_REPORTED",
+  "retrieval_duration_ms": 1094.2,
+  "nonzero_tolerance_usd": 1e-8,
+  "daily_costs": [
+    {
+      "date": "2026-11-01",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Tax": 0,
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-02",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-03",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-04",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-05",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-06",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-07",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-08",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-09",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-10",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.0000055,
+      "credit_usd": -0.0000055,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.0000055,
+        "Usage": 0.0000055
+      }
+    },
+    {
+      "date": "2026-11-14",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-15",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-16",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0,
+      "credit_usd": 0,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Usage": 0
+      }
+    },
+    {
+      "date": "2026-11-17",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.0341388389,
+      "credit_usd": -0.0341388389,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.0341388389,
+        "Usage": 0.0341388389
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3424054974,
+      "credit_usd": -0.3424054974,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3424054974,
+        "Usage": 0.3424054974
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3423999974,
+      "credit_usd": -0.3423999974,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3423999974,
+        "Usage": 0.3423999974
+      }
+    },
+    {
+      "date": "2026-11-20",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3423999974,
+      "credit_usd": -0.3423999974,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3423999974,
+        "Usage": 0.3423999974
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3423999974,
+      "credit_usd": -0.3423999974,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3423999974,
+        "Usage": 0.3423999974
+      }
+    },
+    {
+      "date": "2026-11-22",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3524003149,
+      "credit_usd": -0.3524003149,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3524003149,
+        "Usage": 0.3524003149
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3524058149,
+      "credit_usd": -0.3524058149,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3524058149,
+        "Usage": 0.3524058149
+      }
+    },
+    {
+      "date": "2026-11-24",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3524003208,
+      "credit_usd": -0.3524003208,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3524003208,
+        "Usage": 0.3524003208
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3524003159,
+      "credit_usd": -0.3524003159,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3524003159,
+        "Usage": 0.3524003159
+      }
+    },
+    {
+      "date": "2026-11-26",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3524003159,
+      "credit_usd": -0.3524003159,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3524003159,
+        "Usage": 0.3524003159
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3524003244,
+      "credit_usd": -0.3524003247,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": -3e-10,
+      "cost_usd": -3e-10,
+      "charge_types_usd": {
+        "Credit": -0.3524003247,
+        "Usage": 0.3524003244
+      }
+    },
+    {
+      "date": "2026-11-28",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3524003292,
+      "credit_usd": -0.3524003296,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": -4e-10,
+      "cost_usd": -4e-10,
+      "charge_types_usd": {
+        "Credit": -0.3524003296,
+        "Usage": 0.3524003292
+      }
+    },
+    {
+      "date": "2026-11-29",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3423999974,
+      "credit_usd": -0.3423999974,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3423999974,
+        "Usage": 0.3423999974
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "estimated": false,
+      "data_status": "REPORTED",
+      "usage_cost_usd": 0.3423999974,
+      "credit_usd": -0.3423999974,
+      "tax_usd": 0,
+      "other_cost_usd": 0,
+      "net_cost_usd": 0,
+      "cost_usd": 0,
+      "charge_types_usd": {
+        "Credit": -0.3423999974,
+        "Usage": 0.3423999974
+      }
+    }
+  ],
+  "month": "2026-11",
+  "cost_basis": "AWS_USAGE_BEFORE_CREDITS",
+  "evaluation_day": 10,
+  "days_in_month": 30,
+  "evaluation_missing_dates": [],
+  "evaluation_estimated": false,
+  "monthly_budget": 0,
+  "projected_monthly_cost": 0,
+  "projected_overrun_pct": null,
+  "first_7_days_cost": 0,
+  "first_10_days_cost": 0,
+  "alert_status": "NOT_EVALUABLE",
+  "reason": "NON_POSITIVE_BASELINE_BUDGET",
+  "notification_status": "SKIPPED_NO_ALERT",
+  "notification_message_id": null
+}
